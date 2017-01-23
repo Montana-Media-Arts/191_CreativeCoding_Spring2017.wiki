@@ -5,8 +5,12 @@ Homework will be due at midnight on the specified date for each assignment. Typi
 
 - [Homework Guidelines](Homework Guidelines)
 
+## Course Schedule and Stuff Covered
+To see an up to date list of what has been covered, look at the readme.md on the main repo page.
+[Weekly Breakdown](https://github.com/Montana-Media-Arts/191_CreativeCoding#weekly-breakdown)
+
 ## Resources
 Please feel free to use any of the resources listed on the [Resources](Resources) page. Please also feel free to edit this page and add additional resources you think may be helpful to your fellow classmates.
 
 ## Syllabus
-The [syllabus](https://github.com/Montana-Media-Arts/191_CreativeCoding/blob/master/README.md) is the README.md file in the main repo.
+Link to the course [syllabus](https://github.com/Montana-Media-Arts/191_CreativeCoding/tree/master/_syllabus)
