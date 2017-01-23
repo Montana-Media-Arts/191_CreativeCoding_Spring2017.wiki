@@ -1,4 +1,26 @@
+# Resources for 191 Creative Coding
+
+These are resources that may prove useful for you on this journey.
+
+
+
+### Books
+
+These books are not _mandatory_ however, they are useful resources if you feel like you may want a little more support in your new adventure with coding.
+- [Make: Getting Started with p5.js: Making Interactive Graphics in JavaScript and Processing](http://amzn.to/1PmztVt) is probably your best bet for now if you are looking for a book.
+- If you are interested in some supplemental reading on HTML and CSS, The [HTML & CSS book](http://www.htmlandcssbook.com/) is a nice one.
+- Learn the terminal, it is a powerful tool! [Unix for the Beginning Mage](http://unixmages.com/ufbm.pdf)
+
+
+### Videos
+
+- [Kadenze course](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js/info)
+- [Shiffman Vimeo channel](https://vimeo.com/channels/learningp5js/) -- no ads
+- [Shiffman Youtube playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- has ads
+
+
 ### p5.js Resources
+
 * [p5.js reference](http://p5js.org/reference)
 * [p5.js forum](http://forum.processing.org/two/)
 * [p5.js tutorials](http://p5js.org/tutorials/)
@@ -8,6 +30,7 @@
 * [Intro to Visual Programming with p5.js](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js) - online video tutorials (free with signup)
 
 ### JS Resources
+
 * [Codecademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 * [JavaScript the right way](http://www.jstherightway.org/)
@@ -21,6 +44,7 @@
 * [JavaScript book](http://www.javascriptbook.com/)
 
 ### HTML+CSS Resources
+
 * [HTML & CSS book](http://www.htmlandcssbook.com/)
 * [Codecademy HTML glossary](https://www.codecademy.com/glossary/html#attributes)
 * [Mozilla Intro to HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Introduction)
@@ -28,6 +52,7 @@
 * [Mozilla Getting Started with CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started)
 
 ### General
+
 * [lynda.com](http://www.nyu.edu/lynda) - lots of great tutorials here. Log in with your normal nyu net-id/password for full access.
 * [Codecademy](http://www.codecademy.com/)
 * [Flat Iron School](http://prework.flatironschool.com/web-development/)
@@ -35,13 +60,15 @@
 * [A Brief Introduction to Debugging](http://vimeo.com/channels/debugging) Video Series
 
 ### Tools
+
 * [Github student developer pack](https://education.github.com/pack) - includes Digital Ocean $100 credit and more!
-* [Basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - We'll be using the command line regularly in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`. 
+* [Basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands) - We'll be using the command line regularly in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 * Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
 * Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
 * Mobile debugging [jsconsole.com](http://jsconsole.com)
 * Sharing code snippets (useful for asking questions on the email list): [gist.github.com](http://gist.github.com)
 
 ### Debugging
+
 * [A Brief Intro to Debugging](http://vimeo.com/channels/debugging) Video Series
 * [p5.js debugging tutorial]()
