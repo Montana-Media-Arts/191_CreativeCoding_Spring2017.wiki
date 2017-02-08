@@ -66,7 +66,28 @@ To make you sketch, you will only need to adjust and work in the "sketch.js" fil
 6. Use `text()` to label and "sign" the portrait of your character.
 
 
-#### 4. Make a README.md
+#### 4. Look at your work
+
+In order to check your work as you develop your self-portrait, you will need to open the `index.html` file in a browser. As you make changes to the `sketch.js` file, you will need to;
+
+1. save the sketch.js file.
+2. Re-load the index.html in your web browser.
+
+
+#### 5. Make your repo a live site.
+
+In order make your sketch available publicly, we need to tell github to make your repo available as a live website. DO the following to do this;
+
+1. Navigate to GitHub.com in a browser.
+2. Select your repository.
+3. Select the "settings" tab for your repo. ![Settings tab in github repo](imgs/gitHubSettingsTab.png)
+4. Scroll down to where it says "GitHub Pages".
+5. Under "Source" change it from "none" to "master". ![Example of how to make a repo a github pages site.](imgs/selectorForGHPages.png "Example of how to make a repo a github pages site.")
+6. Then click "save".
+7. In a literal minute or two, refresh the page, and then there should be a green bar, showing you the URL for your new live site! This is your "base url". ![How to get the base URL for your site](imgs/ghPages_URL.png "How to get the base URL for your site")
+
+
+#### 6. Make a README.md
 
 When you are finished, you should add a `README.md` to the same directory you were working in.
 
