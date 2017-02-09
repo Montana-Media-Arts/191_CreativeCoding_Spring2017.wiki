@@ -147,6 +147,14 @@ You will also need to include the link for your live hw sketch/page.
 These should be added on a single line, as links following your name. Please see the "Michael Musick" example below. (You may want to copy that line, and alter it).
 
 
+# Optional Videos to Watch
+
+- [Uploading your sketch](https://vimeo.com/137501397)
+- [Drawing Shapes](https://vimeo.com/137979314)
+- [Color Basics](https://vimeo.com/137979312)
+
+
+
 # SUBMISSIONS
 _Please Submit Your HW Below_
 
