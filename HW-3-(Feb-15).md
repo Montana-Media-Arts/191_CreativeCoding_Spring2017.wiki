@@ -1,15 +1,25 @@
 # Self-Portrait, Monster, or Character Drawing
 
+
+
 For your first assignment in p5.js, you are to draw a _something_. This could be a;
 
 - Self-Portrait
 - Monster
 - Character
 
+#### Deadlines
 
-## Instructions for how to do so
+_You are to be as complete as you possibly can by Monday, Feb. 13th in class._
+
+_The final deadline is Wednesday, Feb. 15th before class._
+
+
+
+# Instructions for how to do so
 
 In order to complete this project you are going to need to start working in p5.js!
+
 
 #### 1. Directory and File Setup
 
@@ -29,7 +39,21 @@ You should then click on `sketch.js`, and see an empty sketch file, as in the pi
 
 ![Example of HW-3 open in Atom](imgs/atom_hw3.png "Example of HW-3 and directory structure, open in atom")
 
-#### 2. Setting up Atom (optional)
+
+#### 2. Add a `README.md`
+
+In this `HW-3` directory, you should also include your `README.md` file for the assignment.
+
+You can do this by right clicking on the directory in atom and selecting "new file". Label it accordingly.
+
+You may also want to add a "New Folder" and label it as `imgs`.
+
+In this folder, I would suggest you store screen shots of your progress made throughout the assignment. This way you can add them to your readme.md and discuss them in your written report.
+
+Your final directory structure should look like the following in atom. ![File and directory tree structure in atom for HW-3](imgs/finalTreeSturc.png "File and directory tree structure in atom for HW-3")
+
+
+#### 3. Setting up Atom (optional)
 
 If you want extra help from atom you should download the following packages. To do this, you will need to open up preferences ('cmd + ,' macOS, 'cntrl + ,' windows).
 
@@ -47,7 +71,7 @@ Click "install" on both of these.
 You should then also search for and install "linter-eslint" & "linter-jshint", which will try to show you code errors as you work.
 
 
-#### 3. Making your sketch.
+#### 4. Making your sketch.
 
 To make you sketch, you will only need to adjust and work in the "sketch.js" file. You will likely need to do the following (_read:_ you will need to).
 
@@ -66,7 +90,7 @@ To make you sketch, you will only need to adjust and work in the "sketch.js" fil
 6. Use `text()` to label and "sign" the portrait of your character.
 
 
-#### 4. Look at your work
+#### 5. Look at your work
 
 In order to check your work as you develop your self-portrait, you will need to open the `index.html` file in a browser. As you make changes to the `sketch.js` file, you will need to;
 
@@ -74,7 +98,14 @@ In order to check your work as you develop your self-portrait, you will need to 
 2. Re-load the index.html in your web browser.
 
 
-#### 5. Make your repo a live site.
+#### 6. Commit your final changes and push
+
+Throughout your development process, you should stage, commit, & push your work at important markers. Remember, this helps you not lose work, and also to be better able to talk about your process later by reviewing your own work and commit messages.
+
+When you are finished with your sketch, you will need to stage, commit, & push all of the changes to your GitHub.com repo.
+
+
+#### 7. Make your repo a live site.
 
 In order make your sketch available publicly, we need to tell github to make your repo available as a live website. DO the following to do this;
 
@@ -84,13 +115,39 @@ In order make your sketch available publicly, we need to tell github to make you
 4. Scroll down to where it says "GitHub Pages".
 5. Under "Source" change it from "none" to "master". ![Example of how to make a repo a github pages site.](imgs/selectorForGHPages.png "Example of how to make a repo a github pages site.")
 6. Then click "save".
-7. In a literal minute or two, refresh the page, and then there should be a green bar, showing you the URL for your new live site! This is your "base url". ![How to get the base URL for your site](imgs/ghPages_URL.png "How to get the base URL for your site")
+7. In a literal minute or two (as in, you must wait a few moments), refresh the page, and then there should be a green bar, showing you the URL for your new live site! This is your "base url". ![How to get the base URL for your site](imgs/ghPages_URL.png "How to get the base URL for your site")
+
+8. When you click this link, nothing will happen, because you do not have an index.html in the top level of your github repo's directory.
+**Instead**, you should copy this link and paste it into a blank text document (or even your readme.md for this week).
+![Showing the Base URL from the GitHub repo settings in a Text Document](imgs/baseURLTextDocument.png)
+
+9. THEN, simply add the name of your HW-3 directory to the end of the url. It should look something like `https://your-github-username.guthub.io/191-work/HW-3`.
+10. Copy this URL and paste it into a browser. Assuming you have uploaded everything to github you should see your sketch!
+11. Keep this link in your README.md and tell us what it is and where it will take us.
 
 
-#### 6. Make a README.md
+#### 8. Add the final content to your README.md
 
-When you are finished, you should add a `README.md` to the same directory you were working in.
+When you are finished, you should also finish writing about your experiences this week in your readme.md.
 
 In this file, you should discuss what you set out to do, what references you utilized, what worked, what didn't work, and any discoveries/breakthroughs you had.
 
 If you have any images you want to include, add a new directory labeled `imgs/`. Place these images in there, and note that your relative URL in your readme would be `![example image url](imgs/myImage.png)`.
+
+
+#### 9. Submit you HW
+
+To submit your homework, you will need to edit this file and add two links. The first is a link to the top-level directory for your HW-3 in your github repo.
+
+The easiest way to get this, is to open your repo, navigate to your HW-3 directory and then copy the link. It will likely look something like; `https://github.com/your-github-username/191-work/tree/master/HW-3`
+![Example of how to select the HW-3 repo link](imgs/hw3repoLink.png)
+
+You will also need to include the link for your live hw sketch/page.
+
+These should be added on a single line, as links following your name. Please see the "Michael Musick" example below. (You may want to copy that line, and alter it).
+
+
+# SUBMISSIONS
+_Please Submit Your HW Below_
+
+- Michael Musick; [GitHub Directory](https://github.com/Montana-Media-Arts/191_CreativeCoding/tree/master/hwExamples/HW-3), [Live Sketch](https://montana-media-arts.github.io/191_CreativeCoding/hwExamples/HW-3/)
