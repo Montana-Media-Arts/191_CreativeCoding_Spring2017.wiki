@@ -162,4 +162,4 @@ _Please Submit Your HW Below_
 - Dylan Belcourt [GitHub Directory] (https://github.com/DylanBelcourt/mart191/tree/master/Monster) [Live Sketch] (https://dylanbelcourt.github.io/mart191/Monster)
 - Luke Boyd [GitHub Directory](https://github.com/lukedevour/MART191/tree/master/HW3) [Live Sketch](https://lukedevour.github.io/MART191/HW3)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-3)
-- Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](file:///Users/SierraCurtis/Desktop/191work/HW-3/index.html0
+- Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](file:///Users/SierraCurtis/Desktop/191work/HW-3/index.html)
