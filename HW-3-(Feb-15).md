@@ -163,3 +163,4 @@ _Please Submit Your HW Below_
 - Luke Boyd [GitHub Directory](https://github.com/lukedevour/MART191/tree/master/HW3) [Live Sketch](https://lukedevour.github.io/MART191/HW3)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-3), [Live Sketch](https://sweber20.github.io/191/HW-3)
 - Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](https://sjocurtis.github.io/191work/HW-3/) 
+- Victoria Thomas; [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-3), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-3/)
