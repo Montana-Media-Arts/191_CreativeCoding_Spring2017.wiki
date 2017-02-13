@@ -161,5 +161,5 @@ _Please Submit Your HW Below_
 - Michael Musick; [GitHub Directory](https://github.com/Montana-Media-Arts/191_CreativeCoding/tree/master/hwExamples/HW-3), [Live Sketch](https://montana-media-arts.github.io/191_CreativeCoding/hwExamples/HW-3/)
 - Dylan Belcourt [GitHub Directory] (https://github.com/DylanBelcourt/mart191/tree/master/Monster) [Live Sketch] (https://dylanbelcourt.github.io/mart191/Monster)
 - Luke Boyd [GitHub Directory](https://github.com/lukedevour/MART191/tree/master/HW3) [Live Sketch](https://lukedevour.github.io/MART191/HW3)
-- Sean Weber [Github Directory](https://github.com/sweber20/191/blob/master/HW-3/README.md), [Live Sketch](https://sweber20.github.io/191/HW-3)
+- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-3), [Live Sketch](https://sweber20.github.io/191/HW-3)
 - Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](https://sjocurtis.github.io/191work/HW-3/) 
