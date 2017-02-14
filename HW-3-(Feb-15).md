@@ -165,3 +165,4 @@ _Please Submit Your HW Below_
 - Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](https://sjocurtis.github.io/191work/HW-3/) 
 - Victoria Thomas; [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-3), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-3/)
 - Alex Schuler [GitHub Directory](https://github.com/Marahute/191-work/tree/master/HW-3)
+- Jeremy Johnson [GitHub Directory](https://github.com/LloydProductions/MART--191/tree/master/HW-3), [Live Sketch](https://lloydproductions.github.io/MART--191/HW-3)
