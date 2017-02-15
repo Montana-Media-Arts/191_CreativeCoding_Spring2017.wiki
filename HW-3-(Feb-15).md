@@ -168,3 +168,4 @@ _Please Submit Your HW Below_
 - Jeremy Johnson [GitHub Directory](https://github.com/LloydProductions/MART--191/tree/master/HW-3), [Live Sketch](https://lloydproductions.github.io/MART--191/HW-3)
 - Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-3), [Live Sketch](https://Audie-12.github.io/191-work/HW-3)
 - Lindsey Sewell [Github Directory](https://github.com/lindseysewell/191-work/tree/master/homework-3), [Live Sketch](https://lindseysewell.github.io/191-work/homework-3/)
+- Brooke Swenumson [GitHub Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-3), [Live Sketch](https://bswenumson.github.io/191-work/Hw-3/)
