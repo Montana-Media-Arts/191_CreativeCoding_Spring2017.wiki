@@ -174,3 +174,4 @@ _Please Submit Your HW Below_
 - Will Baxter [Github Directory] (https://github.com/willbaxter/191-work/tree/master/HW-3), [Live Sketch] (https://willbaxter.github.io/191-work/HW-3)
 - Lane Healy [Github Directory] (https://github.com/LaneHealy/Lane-s-repository/tree/master/HWv2-03/empty-example) [live sketch] (https://lanehealy.github.io/Lane-s-repository/HWv2-03/empty-example/)
 - kevin lopez [Github directory](https://github.com/kaylobro/mart191/tree/master/hw3), [livesketch](https://kaylobro.github.io/mart191/hw3/)
+- Gabrielle Tusberg [github directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-3), [Live Sketch](https://gabrielletusberg.github.io/191-work-/HW-3/)
