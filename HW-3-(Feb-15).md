@@ -171,3 +171,4 @@ _Please Submit Your HW Below_
 - Brooke Swenumson [GitHub Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-3), [Live Sketch](https://bswenumson.github.io/191-work/Hw-3/)
 - Isaac Zahn [GitHub Directory](https://github.com/irzahn/191-work/tree/master/hw-3),[Live Sketch](https://irzahn.github.io/191-work/hw-3/)
 - Ryan Stipe [GitHub Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-03-Assignment),[Live Sketch](https://sngmagician.github.io/CC191-Work/HW-03-Assignment/)
+- Will Baxter [Github Directory] (https://github.com/willbaxter/191-work/tree/master/HW-3), [Live Sketch] (file:///Users/willbaxter/Documents/191-work/HW-3/empty-example/index.html)
