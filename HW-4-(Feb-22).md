@@ -1,0 +1,68 @@
+# HW 4 - Animation, Variables, Map, & MATH
+
+_This is due by class on Wednesday (Feb. 22)_
+
+## Create your first animated sketch!
+
+Use the `draw()` function to create a sketch that changes over time! This sketch can take one of two directions;
+
+1. You can create a character of some sort (similar to last week) that moves
+2. You can create an abstract image that changes over time.
+
+Remember, the key to creating a dynamic sketch is to have function arguments that change overtime, between subsequent iterations of the `draw()` loop.
+
+### Specs:
+
+This sketch should include (all of these):
+
+- Obvious change over time (animation).
+    - This means that the "meat" of your work will be in the `draw()` function.
+    - You will need to use the `setup()` function to "setup" your sketch. This includes;
+        - `createCanvas()`
+- Your sketch should leverage variables to store data, alter data, and pass data around.
+    - Remember, you use the `var` keyword to define a variable namespace.
+    - Remember, variable naming conventions and style guides.
+        - [w3schools variable tutorial](https://www.w3schools.com/js/js_variables.asp)
+        - [multi-word conventions](http://javascript.info/draft/variable-naming)
+    - Pay attention to "scope".
+        - i.e. where you define a variable and how it is used.
+        - Remember, variables defined outside of `setup()` and `draw()` are available globally.
+        - Variables defined in scope and draw are only available to the function they are in.
+        - Variables defined inside `draw()` will be reset every loop.
+            - i.e. The following will result in 2 every time;
+            ```javascript
+            draw(){
+                var incrementingNumber = 1;
+                incrementingNumber = incrementingNumber + 1;
+            }
+            ```
+- One element that changes over time, independently of the mouse (i.e. use variable math).
+- One element controlled by the mouse.
+    - `mouseX`
+    - `mouseY`
+    - You will also likely need to use `map()` to make the incoming mouse data appropriate for the sketch.
+        - [Review the map function.](https://p5js.org/reference/#/p5/map)
+- One element that is in relation to the canvas size.
+    - You will need to use the `width` and/or `height` environment variables to do this.
+
+
+You should also continue to use the skills, functions, and techniques presented in the previous week. This will be necessary to complete the assignment (but you will not be graded for the inclusion).
+
+As always, include lots of comments about what each section, _does_, or is _trying to do_.
+
+
+### 2.	READ AND WATCH _(Optional)_:
+
+These are not required, just watch if you find them helpful!
+
+-	[Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
+-	[Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+-	[map() function](https://vimeo.com/channels/learningp5js/138331801)
+
+
+
+
+# SUBMISSIONS
+_Please Submit Your HW Below_
+
+- 
