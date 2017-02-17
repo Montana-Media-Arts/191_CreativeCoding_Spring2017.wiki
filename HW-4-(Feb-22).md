@@ -51,7 +51,7 @@ You should also continue to use the skills, functions, and techniques presented 
 As always, include lots of comments about what each section, _does_, or is _trying to do_.
 
 
-### 2.	READ AND WATCH _(Optional)_:
+### READ AND WATCH _(Optional)_:
 
 These are not required, just watch if you find them helpful!
 
@@ -65,4 +65,4 @@ These are not required, just watch if you find them helpful!
 # SUBMISSIONS
 _Please Submit Your HW Below_
 
-- 
+-
