@@ -64,5 +64,5 @@ These are not required, just watch if you find them helpful!
 
 # SUBMISSIONS
 _Please Submit Your HW Below_
-- Gabrielle Tusberg [github directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample), [Live Sketch](file:///C:/Users/Charles/Documents/191-work/HW-4/emptyexample/index.html)
+- Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample), [Live Sketch](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample/sketch.js)
 -
