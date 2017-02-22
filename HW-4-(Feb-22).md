@@ -67,3 +67,5 @@ _Please Submit Your HW Below_
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample), [Live Sketch](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample/sketch.js)
 -
 - Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW4), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW4/)
+
+-Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-4), [Live Sketch] (https://lindseysewell.github.io/191-work/homework-4/)
