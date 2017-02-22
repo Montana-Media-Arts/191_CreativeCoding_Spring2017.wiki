@@ -66,4 +66,4 @@ These are not required, just watch if you find them helpful!
 _Please Submit Your HW Below_
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample), [Live Sketch](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-4/emptyexample/sketch.js)
 -
-- Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW4) [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW4/)
+- Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW4), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW4/)
