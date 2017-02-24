@@ -71,4 +71,4 @@ _Please Submit Your HW Below_
 - Jo Curtis [Github Directory] (https://github.com/SJoCurtis/191work/tree/master/HW-4), [Live Sketch] (https://sjocurtis.github.io/191work/HW-4/empty-example/)
 - Ryan Stipe [Github Directory] (https://github.com/SNGmagician/CC191-Work/tree/master/HW-04-Assignment), [Live Sketch] (https://sngmagician.github.io/CC191-Work/HW-04-Assignment/index.html)
 - Victoria (Courtney) Thomas [GitHub Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-4), [Live Sketch] (https://courtneythomas50.github.io/191-work/HW-4/)
-- Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/HW4), [Live Sketch](https://github.com/lukedevour/MART191/blob/master/HW4/sketch.js)
+- Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/HW4), [Live Sketch](https://lukedevour.github.io/MART191/HW4)
