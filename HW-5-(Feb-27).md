@@ -58,6 +58,10 @@ You will likely want to avoid calling the `background()` function in the `draw{}
 
 I have created an example HW-5 sketch for you.
 
+The following is created through the use of algorithmic and random generator procedures.
+
+![Algorithmic Sketch 1 - Digital Smoke on a Clear Blue Day](./imgs/musick_algo_art_ex1.png "Algorithmic Sketch 1 - Digital Smoke on a Clear Blue Day")
+
 - [Live Sketch](https://montana-media-arts.github.io/191_CreativeCoding/hwExamples/HW-5/)
 
 Please also feel free to look at my sketch files on the [github repository](https://github.com/Montana-Media-Arts/191_CreativeCoding/blob/master/hwExamples/HW-5/sketch.js).
