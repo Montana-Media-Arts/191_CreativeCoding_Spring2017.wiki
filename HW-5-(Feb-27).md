@@ -1,0 +1,76 @@
+# HW 5 - Random, Math, & Your First Algorithmic Sketch
+
+_This is due by class on Monday (Feb. 27)_
+
+Algorithmic art is that which creates itself through algorithms dictating the process and details of an emergent work. These works will leverage mathematical functions, randomness, logic, and in recent years complex machine-learning & decision making.
+
+**TODO:** Read the ["algorithmic art" article on wikipedia](https://en.wikipedia.org/wiki/Algorithmic_art).
+
+
+## Specification
+
+Unlike your previous two p5 homework projects, where you explicitly coded each shape, you are to create an algorithmic sketch this week. This algorithmic sketch should leverage the `draw {}` function to create an evolving, algorithmic sketch.
+
+
+This sketch should;
+
+- Use 'global' variables (variables declared outside of `setup{}` and `draw{}`) which, are re-assigned every iteration of the draw loop.
+  - The global variables can change in relationship to themselves,
+  - or to other variables.
+- Devise algorithms with math operators and functions to dictate these evolving relationships (i.e. you should write an algorithm that creates an artwork over time).
+  - You might consider using any of the math functions listed under the "math" section on the [p5 reference page](https://p5js.org/reference/). *You are expected to use at least two of the following functions.
+    - abs()
+    - ceil()
+    - constrain()
+    - dist()
+    - exp()
+    - floor()
+    - lerp()
+    - log()
+    - mag()
+    - max()
+    - min()
+    - norm()
+    - pow()
+    - round()
+    - sq()
+    - sqrt()
+    - acos()
+    - asin()
+    - atan()
+    - atan2()
+    - cos()
+    - sin()
+    - tan()
+  - This is in addition to the standard math operators. *You are expected to use each of the following at least once*.
+    - Addition/Subtraction (`+, -`)
+    - Multiplication (`*`)
+    - Division (`/`) (*remember to avoid divide by 0 errors*)
+    - [Modulo](https://en.wikipedia.org/wiki/Modulo_operation) (`%`)
+- Use at least one random number generator (`random()`).
+
+
+## Suggestions
+
+You will likely want to avoid calling the `background()` function in the `draw{}` loop, as this will overwrite your evolving work.
+
+## Example
+
+I have created an example HW-5 sketch for you.
+
+- [Live Sketch](https://montana-media-arts.github.io/191_CreativeCoding/hwExamples/HW-5/)
+
+Please also feel free to look at my sketch files on the [github repository](https://github.com/Montana-Media-Arts/191_CreativeCoding/blob/master/hwExamples/HW-5/sketch.js).
+
+
+## READ AND WATCH *(Optional)*
+
+-	[Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
+-	[random() function](https://vimeo.com/channels/learningp5js/138327559)
+
+
+# SUBMISSIONS
+
+_Please Submit Your HW Below_
+
+-

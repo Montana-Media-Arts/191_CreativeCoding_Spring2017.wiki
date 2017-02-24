@@ -6,7 +6,7 @@ Therefore, you will post links to your assignments on a unique homework wiki pag
 ## Deliverables
 With each homework assignment, you will be expected to deliver, or do, the following;
 
-1. Develope code that solves the stated problem.
+1. Develop code that solves the stated problem.
     2. This should be your own answer to the problem. You are welcome to work together, and free to look at other solutions via the homework wiki. However, you may not copy others work. You must find your own solutions.
     3. You will post this code to your personal GitHub.com accounts and ensure that it is publicly available.
     4. You will post the link to the active webpage, as well as a direct link to the GitHub directory.
