@@ -73,4 +73,4 @@ _Please Submit Your HW Below_
 - Victoria (Courtney) Thomas [GitHub Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-4), [Live Sketch] (https://courtneythomas50.github.io/191-work/HW-4/)
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/HW4), [Live Sketch](https://lukedevour.github.io/MART191/HW4)
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-4), [Live Sketch] (https://bswenumson.github.io/191-work/Hw-4/)
-- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-4), [Live Sketch](https://sweber20.github.io/191/HW-4/)
+- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-4), [Live Sketch](https://github.com/sweber20/191/blob/master/HW-4/empty-example)
