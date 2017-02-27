@@ -80,3 +80,4 @@ _Please Submit Your HW Below_
 - Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW5), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW5/)
 - Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-5), [Live Sketch] (https://lindseysewell.github.io/191-work/homework-5/)
 - Brooke Swenumson [Github Directory] (https://github.com/Bswenumson/191-work/tree/master/Hw-5), [Live Sketch] (https://bswenumson.github.io/191-work/Hw-5/)
+- Jo Curtis [Github Directory] (https://github.com/SJoCurtis/191work/tree/master/HW-5), [Live Sketch] (https://sjocurtis.github.io/191work/HW-5/empty-example/)
