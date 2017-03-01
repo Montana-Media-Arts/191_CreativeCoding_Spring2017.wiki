@@ -86,4 +86,4 @@ _Please Submit Your HW Below_
 - Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-5), [Live Sketch]
 (https://lloydproductions.github.io/MART--191/HW-5)
 - Ryan Stipe [Github Directory] (https://github.com/SNGmagician/CC191-Work/tree/master/HW-05-Assignment), [Live Sketch] (https://sngmagician.github.io/CC191-Work//HW-05-Assignment/index.html)
-- Sean Weber [Github Directory] (https://github.com/sweber20/191/tree/master/HW-5/empty-example), [Live Sketch} (https://sweber20.github.io/191/HW-5/empty-example)
+- Sean Weber [Github Directory] (https://github.com/sweber20/191/tree/master/HW-5/empty-example), [Live Sketch] (https://sweber20.github.io/191/HW-5/empty-example)
