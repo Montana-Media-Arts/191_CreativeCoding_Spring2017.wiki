@@ -41,4 +41,4 @@ Use many comments for yourself. The nature of this assignment means your code ma
 
 _Please Submit Your HW Below_
 
--
+- Victoria Thomas [Github Directory] (https://github.com/courtneythomas50/191-work/tree/master/HW-6), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-6/)
