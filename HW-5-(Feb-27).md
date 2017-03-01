@@ -82,3 +82,4 @@ _Please Submit Your HW Below_
 - Brooke Swenumson [Github Directory] (https://github.com/Bswenumson/191-work/tree/master/Hw-5), [Live Sketch] (https://bswenumson.github.io/191-work/Hw-5/)
 - Jo Curtis [Github Directory] (https://github.com/SJoCurtis/191work/tree/master/HW-5), [Live Sketch] (https://sjocurtis.github.io/191work/HW-5/empty-example/)
 - Alex Schuler [Github Directory] (https://github.com/Marahute/191-work/tree/master/HW-5), [Live Sketch] (https://marahute.github.io/191-work/HW-5)
+- Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-5), [Live Sketch](https://willbaxter.github.io/191-work/HW-5)
