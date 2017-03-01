@@ -2,9 +2,11 @@
 
 _This is due by class on Monday (March 6th)_
 
-This week, you should work with rule-based animation, motion, and interaction. More specifically, you are to develop a an algorithmic piece that unfolds over time.
+This week, you should work with rule-based animation, motion, and interaction. More specifically, you are to develop an algorithmic piece that unfolds over time. You should use mathematical algorithms, such as last week, as well as utilizing some of the conditional flow statements ( `if()/else, while(), for()` ) from this weeks lecture. 
 
-Additionally, there should be at least one GUI element (button, slider, etc.) that changes the piece in some way when activate.  This may mean that (non-inclusive idea list);
+Additionally, there should be at least one GUI element (button, slider, etc.) that changes the piece in some way when activated (this can include both "mouse over" and/or "mouse clicked" events).  
+
+This might be interpreted as meaning that; (non-inclusive idea list)
 
 - the work restarts with new parameters.
 - the progression of the work visually differs when active.
@@ -16,6 +18,11 @@ Additionally, there should be at least one GUI element (button, slider, etc.) th
 - Try making a rollover, button, or slider from scratch.  Compare your code to these [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compares to interface elements we'll get for free from the browser.
 - Create an algorithmic design with simple parameters.  (One example is [10PRINT](http://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)).
 - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+
+### NOTE:
+
+Use many comments for yourself. The nature of this assignment means your code may get complicated. We will work on creating more simple beautiful code with these same techniques in the coming weeks. So, in the mean time, use lots of comments to help yourself remember "what" and "how" you are doing something.
 
 
 ### READ AND WATCH *(Optional)*
