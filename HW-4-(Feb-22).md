@@ -77,3 +77,4 @@ _Please Submit Your HW Below_
 - Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-4), [Live Sketch] (https://lloydproductions.github.io/MART--191/HW-4)
 - Alex Schuler [Github Directory](https://github.com/Marahute/191-work/tree/master/HW-4), [Live Sketch](https://marahute.github.io/191-work/HW-4)
 - Ike Zahn [Github Directory] (https://github.com/irzahn/191-work/tree/master/hw-4),[live sketch](https://irzahn.github.io/191-work/hw-4)
+- Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-4), /[live sketch](https://Audie-12.github.io/191-work/HW-4)
