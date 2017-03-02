@@ -91,4 +91,4 @@ _Please Submit Your HW Below_
 - Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HW-05), [Live Sketch] (https://LaneHealy.github.io/Lane-s-repository/HW-05)
 - Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-5), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-5/)
 
-- Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-5),[Live Sketch]https://irzahn.github.io/191-work/hw-5)
+- Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-5), [LiveSketch](https://irzahn.github.io/191-work/hw-5)
