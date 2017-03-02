@@ -90,5 +90,5 @@ _Please Submit Your HW Below_
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/HW5), [Live Sketch]( https://lukedevour.github.io/MART191/HW5)
 - Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HW-05), [Live Sketch] (https://LaneHealy.github.io/Lane-s-repository/HW-05)
 - Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-5), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-5/)
-- Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/blob/master/HW-5/empty-example/readme.md), [Live Sketch] ()
+- Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/blob/master/HW-5/empty-example/readme.md), [Live Sketch] (https://gabrielletusberg.github.io/191-work-/HW-5/empty-example/)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-5), [LiveSketch](https://irzahn.github.io/191-work/hw-5)
