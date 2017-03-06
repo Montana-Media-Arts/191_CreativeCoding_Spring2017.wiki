@@ -92,3 +92,4 @@ _Please Submit Your HW Below_
 - Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-5), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-5/)
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-5), [Live Sketch] (https://gabrielletusberg.github.io/191-work-/HW-5/)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-5), [LiveSketch](https://irzahn.github.io/191-work/hw-5)
+- Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-5), [Live Sketch](https://Audie-12.github.io/191-work/HW-5)
