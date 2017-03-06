@@ -52,3 +52,4 @@ _Please Submit Your HW Below_
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-6), [Live Sketch](https://irzahn.github.io/191-work/hw-6)
 - Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-6#what-helped), [Live Sketch](https://sjocurtis.github.io/191work/HW-6/empty-example)
 - Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-6), [Live Sketch](https://Audie-12.github.io/191-work/HW-6)
+- Alex Schuler [Github Directory] (https://github.com/Marahute/191-work/tree/master/HW-6), [Live Sketch] (
