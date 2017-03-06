@@ -51,3 +51,4 @@ _Please Submit Your HW Below_
 - Conner Kruger-Morrison [GitHub Directory] (https://github.com/Noblekrug/191-work/tree/master/Hw-6), [Live Sketch] (https://Noblekrug.github.io/191-work/Hw-6/)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-6), [Live Sketch](https://irzahn.github.io/191-work/hw-6)
 - Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-6#what-helped), [Live Sketch](https://sjocurtis.github.io/191work/HW-6/empty-example)
+- Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-6), [Live Sketch](https://Audie-12.github.io/191-work/HW-6)
