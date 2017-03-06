@@ -46,3 +46,4 @@ _Please Submit Your HW Below_
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-6), [Live Sketch](https://bswenumson.github.io/191-work/Hw-6/)
 - Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-6), [Live Sketch]
 (https://lloydproductions.github.io/MART--191/HW-6)
+- Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW6), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW6/)
