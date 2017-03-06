@@ -47,3 +47,4 @@ _Please Submit Your HW Below_
 - Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-6), [Live Sketch]
 (https://lloydproductions.github.io/MART--191/HW-6)
 - Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW6), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW6/)
+- Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-6) , [Live Sketch] (https://lindseysewell.github.io/191-work/homework-6/)
