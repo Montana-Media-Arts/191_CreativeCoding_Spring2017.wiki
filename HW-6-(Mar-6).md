@@ -49,4 +49,4 @@ _Please Submit Your HW Below_
 - Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW6), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW6/)
 - Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-6) , [Live Sketch] (https://lindseysewell.github.io/191-work/homework-6/)
 - Conner Kruger-Morrison [GitHub Directory] (https://github.com/Noblekrug/191-work/tree/master/Hw-6), [Live Sketch] (https://Noblekrug.github.io/191-work/Hw-6/)
-- Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-6)[Live Sketch](https://irzahn.github.io/191-work/hw-6)
+- Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-6), [Live Sketch](https://irzahn.github.io/191-work/hw-6)
