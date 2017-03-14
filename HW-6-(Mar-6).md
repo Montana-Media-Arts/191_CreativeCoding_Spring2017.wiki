@@ -55,4 +55,4 @@ _Please Submit Your HW Below_
 - Alex Schuler [Github Directory] (https://github.com/Marahute/191-work/tree/master/HW-6), [Live Sketch] (https://marahute.github.io/191-work/HW-6)
 - Ryan Stipe [Github Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-06-Assignment), [Live Sketch](https://sngmagician.github.io/CC191-Work/HW-06-Assignment/index.html)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-6/empty-example) [live Sketch](https://sweber20.github.io/191/HW-6/empty-example)
--Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-6) [Live Sketch] (https://gabrielletusberg.github.io/191-work-/HW-6/)
+- Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-6) [Live Sketch] (https://gabrielletusberg.github.io/191-work-/HW-6/)
