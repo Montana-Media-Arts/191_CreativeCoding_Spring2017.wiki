@@ -43,3 +43,4 @@ Feel free to extend your creative work as well, but know that the main goal of t
 - Sean Weber [Github Repo](https://github.com/sweber20/191/tree/master/HW-7/empty-example), [Live Sketch](https://sweber20.github.io/191/HW-7/empty-example)
 - Will Baxter [Github Repo](https://github.com/willbaxter/191-work/tree/master/HW-7), [Live Sketch](https://willbaxter.github.io/191-work/HW-7)
 - Gabrielle Tusberg [Github Repo](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-7), [Live Sketch](https://gabrielletusberg.github.io/191-work-/HW-7); 
+- Jo Curtis [Github Repo](https://github.com/SJoCurtis/191work/tree/master/HW-7), [Live Sketch](https://sjocurtis.github.io/191work/HW-5/empty-example/) 
