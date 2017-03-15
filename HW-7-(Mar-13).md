@@ -42,3 +42,4 @@ Feel free to extend your creative work as well, but know that the main goal of t
 - Lindsey Sewell [Github Repo](https://github.com/lindseysewell/191-work/tree/master/homework-7), [Live Sketch](https://lindseysewell.github.io/191-work/homework-7)
 - Sean Weber [Github Repo](https://github.com/sweber20/191/tree/master/HW-7/empty-example), [Live Sketch](https://sweber20.github.io/191/HW-7/empty-example)
 - Will Baxter [Github Repo](https://github.com/willbaxter/191-work/tree/master/HW-7), [Live Sketch](https://willbaxter.github.io/191-work/HW-7)
+-Gabrielle Tusberg [Github Repo] (https://github.com/GabrielleTusberg/191-work-/tree/master/HW-7), [Live Sketch] (https://gabrielletusberg.github.io/191-work-/HW-7); 
