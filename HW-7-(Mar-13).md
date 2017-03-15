@@ -39,4 +39,4 @@ Feel free to extend your creative work as well, but know that the main goal of t
 
 # SUBMISSIONS
 
-- [Github Repo](https://github.com/lindseysewell/191-work/tree/master/homework-7), [Live Sketch](https://lindseysewell.github.io/191-work/homework-7)
+- Lindsey Sewell [Github Repo](https://github.com/lindseysewell/191-work/tree/master/homework-7), [Live Sketch](https://lindseysewell.github.io/191-work/homework-7)
