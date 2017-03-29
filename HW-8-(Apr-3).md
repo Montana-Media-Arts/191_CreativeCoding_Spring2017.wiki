@@ -1,4 +1,4 @@
-# HW 8 - A Bunch of Objects from a Single Class
+# A Bunch of Objects from a Single Class
 
 _This is due by class on Monday (April 3rd)_
 
