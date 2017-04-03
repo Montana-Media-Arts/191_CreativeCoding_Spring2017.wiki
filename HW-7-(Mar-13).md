@@ -46,4 +46,4 @@ Feel free to extend your creative work as well, but know that the main goal of t
 - Jo Curtis [Github Repo](https://github.com/SJoCurtis/191work/tree/master/HW-7), [Live Sketch](https://sjocurtis.github.io/191work/HW-5/empty-example/) 
 - Ike Zahn [Github Repo](https://github.com/irzahn/191-work/tree/master/hw-7), [Live Sketch](https://irzahn.github.io/191-work/hw-7)
 - Luke Boyd [Github Repo](https://github.com/lukedevour/MART191/tree/master/HW7), [Live Sketch](https://lukedevour.github.io/MART191/HW7)
-- Jeremy Johnson [Github Repo](https://github.com/LloydProductions/MART--191/blob/master/HW-7/sketch.js), [Live Sketch] (https://https://lloydproductions.github.io/MART--191/HW-7)
+- Jeremy Johnson [Github Repo](https://github.com/LloydProductions/MART--191/blob/master/HW-7/sketch.js), [Live Sketch](https://https://lloydproductions.github.io/MART--191/HW-7)
