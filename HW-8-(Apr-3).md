@@ -95,3 +95,4 @@ Additional material that you can review about objects & arrays.
 
 # SUBMISSIONS
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-8), [Live Sketch](https://bswenumson.github.io/191-work/Hw-8/)
+- Conner Kruger-Morrison [GitHub Directory](https://github.com/Noblekrug/191-work/tree/master/Hw-8), [Live Sketch](https://Noblekrug.github.io/191-work/Hw-8/)
