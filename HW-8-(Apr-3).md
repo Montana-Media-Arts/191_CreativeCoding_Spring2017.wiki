@@ -96,3 +96,4 @@ Additional material that you can review about objects & arrays.
 # SUBMISSIONS
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-8), [Live Sketch](https://bswenumson.github.io/191-work/Hw-8/)
 - Conner Kruger-Morrison [GitHub Directory](https://github.com/Noblekrug/191-work/tree/master/Hw-8), [Live Sketch](https://Noblekrug.github.io/191-work/Hw-8/)
+- Lindsey Sewell [Github Directory](https://github.com/lindseysewell/191-work/tree/master/homework-8), [Live Sketch](https://lindseysewell.github.io/191-work/homework-8)
