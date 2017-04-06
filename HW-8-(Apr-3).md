@@ -100,3 +100,4 @@ Additional material that you can review about objects & arrays.
 - Dylan Belcourt [Github Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW8), [Live Sketch](https://dylanbelcourt.github.io/mart191/HW8/)
 - Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-8),[Live Sketch](https://sjocurtis.github.io/191work/HW-8/empty-example/)
 - Ryan Stipe [Github Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-08-Assignment),[Live Sketch](https://sngmagician.github.io/CC191-Work/HW-08-Assignment/index.html)
+- Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-8), [Live Sketch](https://audie-12.github.io/191-work/HW-8)
