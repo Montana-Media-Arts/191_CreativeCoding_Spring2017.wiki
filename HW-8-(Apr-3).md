@@ -103,3 +103,4 @@ Additional material that you can review about objects & arrays.
 - Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/HW-8), [Live Sketch](https://audie-12.github.io/191-work/HW-8)
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW8), [Live Sketch](https://gabrielletusberg.github.io/191-work-/HW8)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-8), [Live Sketch](https://irzahn.github.io/191-work/hw-8)
+- Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/HW8), [Live Sketch](https://lukedevour.github.io/MART191/HW8)
