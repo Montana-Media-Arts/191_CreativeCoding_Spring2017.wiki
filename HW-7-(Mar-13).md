@@ -48,3 +48,4 @@ Feel free to extend your creative work as well, but know that the main goal of t
 - Luke Boyd [Github Repo](https://github.com/lukedevour/MART191/tree/master/HW7), [Live Sketch](https://lukedevour.github.io/MART191/HW7)
 - Jeremy Johnson [Github Repo](https://github.com/LloydProductions/MART--191/blob/master/HW-7/sketch.js), [Live Sketch](https://https://lloydproductions.github.io/MART--191/HW-7)
 - Audra Searcy [Github Repo](https://github.com/Audie-12/191-work/tree/master/HW-7), [Live Sketch](https://audie-12.github.io/191-work/HW-7)
+- Ryan Stipe [Github Repo](https://github.com/SNGmagician/CC191-Work/tree/master/HW-07-Assignment), [Live Sketch](https://sngmagician.github.io/CC191-Work/HW-07-Assignment/index.html)
