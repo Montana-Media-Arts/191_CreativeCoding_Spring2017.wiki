@@ -105,4 +105,4 @@ Additional material that you can review about objects & arrays.
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW8), [Live Sketch](https://gabrielletusberg.github.io/191-work-/HW8)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-8), [Live Sketch](https://irzahn.github.io/191-work/hw-8)
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/HW8), [Live Sketch](https://lukedevour.github.io/MART191/HW8)
-- Lane Healy [Github Directory}(https://github.com/LaneHealy/Lane-s-repository/master/HW-08), [Live Sketch](https://LaneHealy.github.io/Lane-s-repository/HW-08)
+- Lane Healy [Github Directory}, [Live Sketch](https://LaneHealy.github.io/Lane-s-repository/HW-08)
