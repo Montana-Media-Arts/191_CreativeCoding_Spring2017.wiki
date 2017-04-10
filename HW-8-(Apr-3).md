@@ -7,7 +7,7 @@ For your homework this week, develop a piece that is creates and manages 500 dyn
 -	Your class should include both parameters & functions
 -	The functions should cause the object to do something
 -	This sketch does not necessarily need to be interactive for the user
--	Your class should be written in a seperate `.js` file that you link to from your `index.html`
+-	Your class should be written in a separate `.js` file that you link to from your `index.html`
     -	Your index you will need to include the line; `<script language="javascript" type="text/javascript" src="./relativePathToMyClassFile.js"></script>`
     -	This should occur before the line that pulls in the `sketch.js` file.
     -	As such, you directory should look something like.
@@ -94,6 +94,7 @@ Additional material that you can review about objects & arrays.
 
 
 # SUBMISSIONS
+
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-8), [Live Sketch](https://bswenumson.github.io/191-work/Hw-8/)
 - Conner Kruger-Morrison [GitHub Directory](https://github.com/Noblekrug/191-work/tree/master/Hw-8), [Live Sketch](https://Noblekrug.github.io/191-work/Hw-8/)
 - Lindsey Sewell [Github Directory](https://github.com/lindseysewell/191-work/tree/master/homework-8), [Live Sketch](https://lindseysewell.github.io/191-work/homework-8)
