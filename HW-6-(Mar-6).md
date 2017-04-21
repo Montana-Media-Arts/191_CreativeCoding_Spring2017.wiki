@@ -46,7 +46,7 @@ _Please Submit Your HW Below_
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-6), [Live Sketch](https://bswenumson.github.io/191-work/Hw-6/)
 - Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-6), [Live Sketch]
 (https://lloydproductions.github.io/MART--191/HW-6)
-- Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW6), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW6/)
+- Dylan Belcourt [Github Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW6), [Live Sketch](https://dylanbelcourt.github.io/mart191/HW6/)
 - Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-6) , [Live Sketch] (https://lindseysewell.github.io/191-work/homework-6/)
 - Conner Kruger-Morrison [GitHub Directory] (https://github.com/Noblekrug/191-work/tree/master/Hw-6), [Live Sketch] (https://Noblekrug.github.io/191-work/Hw-6/)
 - Ike Zahn [Github Directory](https://github.com/irzahn/191-work/tree/master/hw-6), [Live Sketch](https://irzahn.github.io/191-work/hw-6)
