@@ -107,3 +107,4 @@ Additional material that you can review about objects & arrays.
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/HW8), [Live Sketch](https://lukedevour.github.io/MART191/HW8)
 - Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HW-08), [Live Sketch](https://LaneHealy.github.io/Lane-s-repository/HW-08)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-8/empty-example), [Live Sketch](https://sweber20.github.io/191/HW-8/empty-example)
+- Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-8), [Live Sketch](https://willbaxter.github.io/191-work/HW-8)
