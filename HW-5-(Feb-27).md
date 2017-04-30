@@ -77,16 +77,15 @@ Please also feel free to look at my sketch files on the [github repository](http
 
 _Please Submit Your HW Below_
 
-- Dylan Belcourt [Github Directory] (https://github.com/DylanBelcourt/mart191/tree/master/HW5), [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW5/)
-- Lindsey Sewell [Github Directory] (https://github.com/lindseysewell/191-work/tree/master/homework-5), [Live Sketch] (https://lindseysewell.github.io/191-work/homework-5/)
-- Brooke Swenumson [Github Directory] (https://github.com/Bswenumson/191-work/tree/master/Hw-5), [Live Sketch] (https://bswenumson.github.io/191-work/Hw-5/)
-- Jo Curtis [Github Directory] (https://github.com/SJoCurtis/191work/tree/master/HW-5), [Live Sketch] (https://sjocurtis.github.io/191work/HW-5/empty-example/)
-- Alex Schuler [Github Directory] (https://github.com/Marahute/191-work/tree/master/HW-5), [Live Sketch] (https://marahute.github.io/191-work/HW-5)
+- Dylan Belcourt [Github Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW5), [Live Sketch](https://dylanbelcourt.github.io/mart191/HW5/)
+- Lindsey Sewell [Github Directory](https://github.com/lindseysewell/191-work/tree/master/homework-5), [Live Sketch](https://lindseysewell.github.io/191-work/homework-5/)
+- Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-5), [Live Sketch](https://bswenumson.github.io/191-work/Hw-5/)
+- Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-5), [Live Sketch](https://sjocurtis.github.io/191work/HW-5/empty-example/)
+- Alex Schuler [Github Directory](https://github.com/Marahute/191-work/tree/master/HW-5), [Live Sketch](https://marahute.github.io/191-work/HW-5)
 - Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-5), [Live Sketch](https://willbaxter.github.io/191-work/HW-5)
-- Jeremy Johnson [Github Directory] (https://github.com/LloydProductions/MART--191/tree/master/HW-5), [Live Sketch]
-(https://lloydproductions.github.io/MART--191/HW-5)
-- Ryan Stipe [Github Directory] (https://github.com/SNGmagician/CC191-Work/tree/master/HW-05-Assignment), [Live Sketch] (https://sngmagician.github.io/CC191-Work//HW-05-Assignment/index.html)
-- Sean Weber [Github Directory] (https://github.com/sweber20/191/tree/master/HW-5/empty-example), [Live Sketch] (https://sweber20.github.io/191/HW-5/empty-example)
+- Jeremy Johnson [Github Directory](https://github.com/LloydProductions/MART--191/tree/master/HW-5), [Live Sketch](https://lloydproductions.github.io/MART--191/HW-5)
+- Ryan Stipe [Github Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-05-Assignment), [Live Sketch](https://sngmagician.github.io/CC191-Work//HW-05-Assignment/index.html)
+- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-5/empty-example), [Live Sketch](https://sweber20.github.io/191/HW-5/empty-example)
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/HW5), [Live Sketch]( https://lukedevour.github.io/MART191/HW5)
 - Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HW-05), [Live Sketch] (https://LaneHealy.github.io/Lane-s-repository/HW-05)
 - Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/HW-5), [Live Sketch](https://courtneythomas50.github.io/191-work/HW-5/)
