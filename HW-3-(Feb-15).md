@@ -159,7 +159,7 @@ These should be added on a single line, as links following your name. Please see
 _Please Submit Your HW Below_
 
 - Michael Musick; [GitHub Directory](https://github.com/Montana-Media-Arts/191_CreativeCoding/tree/master/hwExamples/HW-3), [Live Sketch](https://montana-media-arts.github.io/191_CreativeCoding/hwExamples/HW-3/)
-- Dylan Belcourt [GitHub Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW3-Monster) [Live Sketch] (https://dylanbelcourt.github.io/mart191/HW3-Monster)
+- Dylan Belcourt [GitHub Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW3-Monster) [Live Sketch](https://dylanbelcourt.github.io/mart191/HW3-Monster)
 - Luke Boyd [GitHub Directory](https://github.com/lukedevour/MART191/tree/master/HW3) [Live Sketch](https://lukedevour.github.io/MART191/HW3)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/HW-3), [Live Sketch](https://sweber20.github.io/191/HW-3)
 - Jo Curtis;[Github Directory](https://github.com/SJoCurtis/191work/tree/master/HW-3), [Live Sketch](https://sjocurtis.github.io/191work/HW-3/) 
@@ -172,7 +172,7 @@ _Please Submit Your HW Below_
 - Isaac Zahn [GitHub Directory](https://github.com/irzahn/191-work/tree/master/hw-3),[Live Sketch](https://irzahn.github.io/191-work/hw-3/)
 - Ryan Stipe; [GitHub Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-03-Assignment),[Live Sketch](https://sngmagician.github.io/CC191-Work/HW-03-Assignment/)
 - Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-3), [Live Sketch](https://willbaxter.github.io/191-work/HW-3)
-- Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HWv2-03/empty-example) [live sketch] (https://lanehealy.github.io/Lane-s-repository/HWv2-03/empty-example/)
+- Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/HWv2-03/empty-example) [live sketch](https://lanehealy.github.io/Lane-s-repository/HWv2-03/empty-example/)
 - kevin lopez [Github directory](https://github.com/kaylobro/mart191/tree/master/hw3), [livesketch](https://kaylobro.github.io/mart191/hw3/)
 - Gabrielle Tusberg [github directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-3), [Live Sketch](https://gabrielletusberg.github.io/191-work-/HW-3/)
 - Conner Kruger-Morrison [GitHub Directory](https://github.com/Noblekrug/191-work/tree/master/Hw-3), [Live Sketch](https://noblekrug.github.io/191-work/Hw-3/)
