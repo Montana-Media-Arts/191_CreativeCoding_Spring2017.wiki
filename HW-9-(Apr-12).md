@@ -17,3 +17,4 @@ You are free to create whatever you want for this sketch. If you are having a ha
 - Ryan Stipe [Github Directory](https://github.com/SNGmagician/CC191-Work/tree/master/HW-09-Assignment),[Live Sketch](https://sngmagician.github.io/CC191-Work/HW-09-Assignment/index.html)
 - Dylan Belcourt [Github Directory](https://github.com/DylanBelcourt/mart191/tree/master/HW9), [Live Sketch](https://dylanbelcourt.github.io/mart191/HW9/)
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-9) [Live Sketch]( https://gabrielletusberg.github.io/191-work-/HW-9)
+- Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-9), [Live Sketch](https://willbaxter.github.io/191-work/HW-9)
