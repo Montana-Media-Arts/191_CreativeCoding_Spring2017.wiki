@@ -1,4 +1,5 @@
 _Artwork/Code & Demo Video Due; in class, Monday, May 8th @ 10:10AM_
+
 _Final Paper PDF Due; Monday, May 8th @ 11:59pm_
 
 ## Deliverables
