@@ -17,7 +17,7 @@ _Final Paper PDF Due; Monday, May 8th @ 11:59pm_
 Please e-mail your final PDF paper to [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu?Subject=MART191%20Final%20Paper) with the subject "MART191 Final Paper".
 
 
-# Submission Links (for code, and readme (with video link))
+# Submission Links (for code, and readme [with video link])
 
 _Please provide a link to your artworks code base and to your readme (please remember to link to your video demo from your readme)_
 
