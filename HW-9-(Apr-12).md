@@ -19,4 +19,4 @@ You are free to create whatever you want for this sketch. If you are having a ha
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/HW-9) [Live Sketch]( https://gabrielletusberg.github.io/191-work-/HW-9)
 - Will Baxter [Github Directory](https://github.com/willbaxter/191-work/tree/master/HW-9), [Live Sketch](https://willbaxter.github.io/191-work/HW-9)
 - Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/Hw-9), [Live Sketch](https://bswenumson.github.io/191-work/Hw-9/)
-- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/final/empty-example), [Live Sketch](https://sweber20.github.io/191/final/empty-example)
+- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/Final/empty-example), [Live Sketch](https://sweber20.github.io/191/Final/empty-example)
