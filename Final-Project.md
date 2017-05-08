@@ -31,3 +31,4 @@ _Please provide a link to your artworks code base and to your readme (please rem
 - Luke Boyd [Github Directory](https://github.com/lukedevour/MART191/tree/master/FINAL), [Live Sketch](https://lukedevour.github.io/MART191/FINAL),[youtube video](https://youtu.be/ChoyDMaqvFY)
 - Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/FinalProject), [Live Sketch](https://sjocurtis.github.io/191work/FinalProject/SongShit/), [Video](https://www.youtube.com/watch?v=2Fxr1ClfnIk)
 - Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/Final), [Live Sketch](https://audie-12.github.io/191-work/Final/)
+- Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/Final/empty-example), [Live Sketch](https://sweber20.github.io/191/Final/empty-example)
