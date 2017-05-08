@@ -26,4 +26,4 @@ _Please provide a link to your artworks code base and to your readme (please rem
 - Lindsey Sewell [Github Directory](https://github.com/lindseysewell/191-work/tree/master/final-project), [Live Sketch](https://lindseysewell.github.io/191-work/final-project/)
 - Conner Kruger-Morrison [GitHub Directory](https://github.com/Noblekrug/191-work/tree/master/finalproject), [Live Sketch](https://Noblekrug.github.io/191-work/finalproject/)
 - Dylan Belcourt [Github Directory](https://github.com/DylanBelcourt/mart191/tree/master/final/project), [Live Sketch](https://dylanbelcourt.github.io/mart191/final/project/)
-- Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/final), [Live Sketch](https://lanehealy.github.io/Lane-s-repository/Final)
+- Lane Healy [Github Directory](https://github.com/LaneHealy/Lane-s-repository/tree/master/Final), [Live Sketch](https://lanehealy.github.io/Lane-s-repository/Final)
