@@ -22,3 +22,4 @@ Please e-mail your final PDF paper to [michael.musick@umontana.edu](mailto:micha
 _Please provide a link to your artworks code base and to your readme (please remember to link to your video demo from your readme)_
 
 - Gabrielle Tusberg [Github Directory](https://github.com/GabrielleTusberg/191-work-/tree/master/FinalProject) [Live Sketch]( https://gabrielletusberg.github.io/191-work-/FinalProject)
+- Brooke Swenumson [Github Directory](https://github.com/Bswenumson/191-work/tree/master/FinalPro), [Live Sketch](https://bswenumson.github.io/191-work/FinalPro/)
