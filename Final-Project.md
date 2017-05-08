@@ -32,4 +32,4 @@ _Please provide a link to your artworks code base and to your readme (please rem
 - Jo Curtis [Github Directory](https://github.com/SJoCurtis/191work/tree/master/FinalProject), [Live Sketch](https://sjocurtis.github.io/191work/FinalProject/SongShit/), [Video](https://www.youtube.com/watch?v=2Fxr1ClfnIk)
 - Audra Searcy [Github Directory](https://github.com/Audie-12/191-work/tree/master/Final), [Live Sketch](https://audie-12.github.io/191-work/Final/)
 - Sean Weber [Github Directory](https://github.com/sweber20/191/tree/master/Final/empty-example), [Live Sketch](https://sweber20.github.io/191/Final/empty-example)
-- Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/FinalProject), [Live Sketch](https://courtneythomas50.github.io/191-work/FinalProject/)
+- Victoria Thomas [Github Directory](https://github.com/courtneythomas50/191-work/tree/master/Final%20Project), [Live Sketch](https://courtneythomas50.github.io/191-work/Final%20Project/)
